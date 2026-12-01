@@ -8,6 +8,9 @@ next/next-custom.css is yours — change --next-brand etc. there to re-tint ever
 To Install:
 
 unzip osticket-next-skin.zip && cd osticket-next-skin
-php install.php /var/www/html/osticket     # the osTicket root (has scp/, include/, css/)
+
+php install.php /var/www/html/osticket
+
+# the osTicket root (has scp/, include/, css/)
 
 <img width="1920" height="1200" alt="skin-preview-client-portal" src="https://github.com/user-attachments/assets/590bef9a-d9d9-4d8b-acf8-9ee3aa49c694" />
